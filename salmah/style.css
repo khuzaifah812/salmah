@@ -1,0 +1,89 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    background-color: #eeebeb;
+    font-family: Arial, sans-serif;
+}
+header{
+    background-color: rgb(149, 212, 239);
+    color: #fff;
+    padding: 20px;
+}
+h1{
+    font-size: 36px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+nav ul li {
+    border: 2px solid black;
+    border-radius: 4px;
+    color: #fff;
+    padding: 4px;
+    margin: 4px;
+    font-size: 16px;
+    background-color: rgb(9, 175, 247);
+    display: inline-block;
+    text-decoration: none;
+    text-align: left;
+}
+nav ul li a{
+    text-decoration: none;
+}
+nav ul li:hover{
+    background-color: rgb(9, 247, 9);
+    color: #fff;
+}
+h2, h3, h4, h5, h6{
+    color: #333;
+    margin-bottom: 10px;
+    text-align: center;}
+p{
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+.intro
+{
+    text-align: center;
+    margin-top: 50px;
+}
+.intro-text p{
+    margib-top: 80px;
+    font-size: 38px;
+    font-weight: bolder;
+    overflow: hidden;
+    color: #47ee0b;
+    display: inline-block;
+    white-space: nowrap;
+
+    border-right: 3px solid #47ee0b;
+    animation: typing 25s  steps(42) forwards , blink 4s steps(2) infinite;
+}
+
+@keyframes typing{
+    0%{
+        width: 0;
+        opacity: 1;
+    }
+
+    100%{
+        width: 42ch;
+        opacity: 1;
+    }
+}
+
+@keyframes blink{
+   50%{
+    border-color:transparent;
+   }
+}
+
+.skills ul li{
+    display: inline-block;
+    padding: 10px 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
